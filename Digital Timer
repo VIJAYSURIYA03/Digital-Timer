@@ -1,0 +1,19 @@
+<html>
+    <head>
+        <title>Digital time</title>
+    </head>
+    <body style="text-align:center;
+        font-size:30px;color:rgb(9, 16, 16);">
+        <h2>DigitalTimer</h2>
+        <div id="clock"></div>
+        <script>
+            function updateClock(){
+                let now=new Date();
+                document.getElementById("clock").innerText=now.toLocaleTimeString();
+            }
+            setInterval(updateClock(),1000);
+            updateClock();
+        </script>   
+
+    </body>
+</html>
